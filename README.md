@@ -1,0 +1,1 @@
+This project demonstrates how to build a custom rate-limiting middleware from scratch without external dependencies like express-rate-limit. It is specifically designed to protect sensitive routes like /login and /register from brute-force attacks.
